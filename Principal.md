@@ -52,5 +52,5 @@ Se trabajará con una rama “master”, donde se ubicarán las versiones probad
 - Aplicación web Código Fuente  
 - Browser 
 
-## Licencia: 
+## Licencia
 Por definir  
