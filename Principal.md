@@ -6,9 +6,10 @@ Crear un foro en donde los estudiantes puedan encontrar clases ofertadas por pro
 
 ## Comunicación 
 
-- Zoom 
+- [Zoom](https://us04web.zoom.us/j/74161259135?pwd=M2NjSXc1RzA1b2VUQlJ4NnFDc0pGZz09)  
 
-- Discord 
+
+- [Discord](https://discord.gg/P36HH4Gk) 
 
 - Word online  
 
